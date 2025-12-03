@@ -1,1 +1,1 @@
-# Tableau-Project
+Tableau Project I did for a boot camp (coursecareers). It was using data from a superstore and went over the data of their products and how they changed over time. It asked questions involving the time period of covid and how it affetced prices and supply and demand during that time. Created a dahsboard/story to go over changes in certain categories creating dynamic graphs.
